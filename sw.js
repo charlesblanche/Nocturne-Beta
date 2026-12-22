@@ -1,5 +1,5 @@
 /* Versioned application shell only. Never read or delete character storage. */
-const VERSION='4.0.8';
+const VERSION='4.0.9';
 const ROOT=new URL('./',self.registration.scope).href;
 const INDEX=new URL('./index.html',ROOT).href;
 const PREFIX='nocturne-shell:'+self.registration.scope+':';
